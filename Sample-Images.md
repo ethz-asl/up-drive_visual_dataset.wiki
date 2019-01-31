@@ -1,4 +1,3 @@
-# Sample Images
 ![](https://github.com/ethz-asl/up-drive_visual_dataset/blob/master/sample_images/1521454409-83.png)
 ![](https://github.com/ethz-asl/up-drive_visual_dataset/blob/master/sample_images/1527846967-02.png)
 ![](https://github.com/ethz-asl/up-drive_visual_dataset/blob/master/sample_images/1537793167-22_f.png)
